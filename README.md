@@ -21,7 +21,7 @@ Both tasks are 100% rule-compliant: no external chess datasets, no PGN lookups, 
 ## Repository Layout
 
 ```text
-SriramManda-square-one/
+Sriram-square-one/
 ├── README.md                      # You are here
 ├── task1/
 │   ├── submission.csv             # Final selected Kaggle submission (14,732 rows, id,elo)
