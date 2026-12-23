@@ -1,0 +1,23 @@
+# Raw competition data (do not redistribute)
+task1/data/
+*.csv
+!task1/submission.csv
+
+# Large caches, checkpoints, and scratch predictions
+task1/cache/
+task1/preds/
+task1/models/
+*.npy
+*.npz
+*.pkl
+*.pt
+*.onnx
+*.zip
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
