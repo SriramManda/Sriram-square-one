@@ -1,7 +1,7 @@
 # IITG.ai Square One — Chess Elo Prediction & Chess Bot
 
 **Name:** Manda Sriram  
-**Roll Number:** `2601220XX`  
+**Roll Number:** `260XXXXXX`  
 **Department:** Chemical Science and Technology, IIT Guwahati  
 **GitHub:** [`SriramManda`](https://github.com/SriramManda)
 
